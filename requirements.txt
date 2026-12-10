@@ -1,0 +1,12 @@
+# Direct runtime dependencies observed in the reference Ubuntu 24.04 / Python 3.12 environment.
+# For CPU PyTorch, install requirements-cpu.txt first; see docs/INSTALL.md.
+openai==1.109.1
+mcp==2.3.0
+sherpa-onnx==2.0.3
+sounddevice==0.5.6
+numpy==2.5.4
+ultralytics==8.4.224
+opencv-python==5.1.0.95
+torch==2.15.0
+torchvision==0.29.2
+typing_extensions==4.16.0

@@ -1,0 +1,49 @@
+# ROS generated artifacts, including accidentally nested workspaces
+**/build/
+**/install/
+**/log/
+**/COLCON_IGNORE
+
+# Python environments and caches
+.venv/
+venv/
+yolo/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+local*.yaml
+
+# Downloaded models and generated media
+*.pt
+*.onnx
+*.tar.bz2
+*.zip
+*.wav
+*.mp4
+*.bag
+*.db3
+*.mcap
+runs/
+recordings/
+*.log
+
+# Backups and editors
+.asr_backup_*/
+*.bak
+*~
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

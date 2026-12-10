@@ -1,0 +1,37 @@
+asr_node:
+  ros__parameters:
+    device: -1
+    sample_rate: 16000
+    chunk_seconds: 0.1
+    num_threads: 1
+    endpoint_silence: 1.2
+    max_utterance_seconds: 20.0
+    audio_file: ""
+
+llm_agent_node:
+  ros__parameters:
+    input_mode: topic
+    asr_topic: /asr/final
+    wake_word: 机器人
+    use_llm: true
+    llm_model: deepseek-chat
+    llm_timeout: 15.0
+    max_command_age: 20.0
+    mcp_url: http://127.0.0.1:8000/sse
+
+mcp_server_node:
+  ros__parameters:
+    mcp_host: 127.0.0.1
+    mcp_port: 8000
+
+yolo_pedestrian_node:
+  ros__parameters:
+    camera_index: 0
+    conf_thres: 0.55
+    iou_thres: 0.45
+    process_rate: 30
+    show_video: false
+    imgsz: 320
+    center_band: 180
+    area_forward: 58000.0
+    area_backward: 78260.0
