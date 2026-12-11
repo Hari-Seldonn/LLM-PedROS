@@ -100,7 +100,7 @@ ros2 launch ai_pkg voice_pedestrian.launch.py
 - [许可现状与第三方来源](LICENSE.md)
 
 ## 其他图片
-![详细框架图片](./imgs/111.png "外接显示屏后，便于调试")
+![详细框架图片](./imgs/111.jpg "外接显示屏后，便于调试")
 
 ## 最后
 感谢当初一块共同奋战的ccw和lx以及lxx老师，各司其职，完成整个小车的搭建和调试以及最后完赛。
